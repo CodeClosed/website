@@ -13,13 +13,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const htmlRoot = document.documentElement;
   const themeToggleBtn = document.getElementById('themeToggle');
   const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+  const siteFavicon = document.getElementById('siteFavicon');
 
   function syncThemeUI(theme) {
     if (themeToggleBtn) {
       themeToggleBtn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
     }
     if (themeColorMeta) {
-      themeColorMeta.setAttribute('content', theme === 'dark' ? '#09090b' : '#fafaf9');
+      themeColorMeta.setAttribute('content', theme === 'dark' ? '#09090b' : '#ffffff');
+    }
+    if (siteFavicon) {
+      const bg = theme === 'dark' ? '%23fafafa' : '%2318181b';
+      const fg = theme === 'dark' ? '%2309090b' : '%23fafafa';
+      siteFavicon.setAttribute(
+        'href',
+        `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='${bg}'/%3E%3Ctext x='32' y='45' font-family='Newsreader,Georgia,serif' font-size='38' font-weight='500' fill='${fg}' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E`
+      );
     }
   }
 
@@ -192,9 +201,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const targetEl = document.querySelector(targetId);
       if (targetEl) {
         e.preventDefault();
-        if (targetEl.classList.contains('reveal-target')) {
-          targetEl.classList.add('is-visible');
-        }
         const headerOffset = 70;
         const elementPosition = targetEl.getBoundingClientRect().top;
         const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
@@ -399,63 +405,6 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', onScrollOrResize, { passive: true });
     window.addEventListener('hashchange', updateScrollSpy);
     updateScrollSpy();
-  }
-
-  // --------------------------------------------------------------------------
-  // 8. SUBTLE SCROLL-TRIGGERED REVEALS (Disabled when reduced-motion active)
-  // --------------------------------------------------------------------------
-  const revealTargets = Array.from(document.querySelectorAll('.content-section'));
-
-  function revealAtOrAbove(limitTop) {
-    revealTargets.forEach((el) => {
-      if (el.classList.contains('is-visible')) return;
-      const docTop = el.getBoundingClientRect().top + window.scrollY;
-      if (docTop <= limitTop) {
-        el.classList.add('is-visible');
-      }
-    });
-  }
-
-  if (!prefersReducedMotion.matches && 'IntersectionObserver' in window && revealTargets.length > 0) {
-    htmlRoot.classList.add('reveal-enabled');
-
-    revealTargets.forEach((el) => {
-      el.classList.add('reveal-target');
-    });
-
-    const hashTarget = window.location.hash ? document.querySelector(window.location.hash) : null;
-    const initialLimitTop = Math.max(
-      window.scrollY + window.innerHeight * 0.95,
-      hashTarget ? hashTarget.getBoundingClientRect().top + window.scrollY + 100 : 0
-    );
-    revealAtOrAbove(initialLimitTop);
-
-    const revealObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        rootMargin: '0px 0px -40px 0px',
-        threshold: 0.04
-      }
-    );
-
-    revealTargets.forEach((el) => {
-      if (!el.classList.contains('is-visible')) {
-        revealObserver.observe(el);
-      }
-    });
-
-    const syncRevealsOnJump = () => {
-      revealAtOrAbove(window.scrollY + window.innerHeight * 0.98);
-    };
-    window.addEventListener('load', syncRevealsOnJump);
-    window.addEventListener('hashchange', syncRevealsOnJump);
   }
 
   // --------------------------------------------------------------------------

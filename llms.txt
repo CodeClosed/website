@@ -1,0 +1,32 @@
+# Vihaan Varshney
+
+> Personal portfolio of Vihaan Varshney — Software & AI/ML Engineer, B.Tech CSE (AI & ML) student at VIT Vellore (CGPA 9.26).
+
+## Primary Pages & Files
+
+- [Portfolio Home](https://vihaanvarshney.com/): Full editorial portfolio covering experience, technical stack, featured engineering projects, education, certifications, and contact information.
+- [Resume (PDF)](https://vihaanvarshney.com/Resume.pdf): 1-page ATS-friendly resume.
+- [Sitemap](https://vihaanvarshney.com/sitemap.xml): XML sitemap.
+
+## Experience
+
+- **AI / ML Intern — Carbonetics Carbon Capture Pvt. Ltd.** (June 2026 – July 2026): End-to-end applied ML pipelines for industrial carbon capture, EDA, preprocessing, feature engineering, regression/classification modeling, and REST API inference serving.
+- **Google Student Ambassador — VIT Vellore** (Nov 2026 – Present): Representing Google and its Gemini ecosystem at VIT Vellore.
+
+## Featured Projects
+
+- [The Fresh Programming Language](https://github.com/CodeClosed/fresh-lang): Statically-typed language with Pratt parser, bytecode compiler, stack VM, mark-and-sweep GC, and published PyPI release.
+- [OS Process Simulator & CPU Scheduler](https://github.com/CodeClosed/OS-Project-PCB-State): 5-state PCB lifecycle visualizer with 6 CPU scheduling algorithms and dynamic Gantt charts.
+- [NutriMenu AI Platform](https://github.com/CodeClosed/AI-Project): Biometric 3-tier food recommendation system with EasyOCR text extraction and Google Gemini Flash.
+- [Chest X-Ray AI Analysis System](https://github.com/CodeClosed/Cloud-Project): Dual-model medical imaging service (U-Net lung segmentation + EfficientNetB0 classification) with Grad-CAM heatmaps.
+- [FIX_MASTER Service Dispatch](https://github.com/CodeClosed/FIX_MASTER): Relational PostgreSQL system with 3NF/BCNF schema normalization, automated audit triggers, and stored procedures.
+- [FixPlz Facilities & Work-Orders](https://github.com/sudeep-codes/FixPlz): Collaborative campus grievance platform with PostgreSQL Row-Level Security (RLS) and Celery task queues.
+- [Web-Based Inventory Management](https://github.com/CodeClosed/Web-Programing-Project-IMS-24BAI0158): Client-side inventory platform with CSV/JSON import/export and audit logs.
+- [Minimalist Editorial Portfolio](https://github.com/CodeClosed/website): Pure HTML5, CSS3, and Vanilla JS engineering portfolio.
+- [New Tab Dashboard (Brave & Chrome Extension)](https://github.com/CodeClosed/brave-newtab-dashboard): Local-first Manifest V3 New Tab extension.
+
+## Contact
+
+- Email: mailto:vihaan.varshney@outlook.com
+- GitHub: https://github.com/CodeClosed
+- LinkedIn: https://www.linkedin.com/in/vihaan-varshney/
