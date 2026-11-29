@@ -50,6 +50,14 @@ An architectural, editorial engineering portfolio for **Vihaan Varshney**, Softw
 ├── index.html              # Main semantic HTML5 document
 ├── styles.css              # Editorial styling, typography & light/dark theme tokens
 ├── script.js               # Theme toggler, filters, mobile drawer & clipboard actions
+├── chat-widget.css         # Floating Vihaan AI chat widget styles (theme-token synced)
+├── chat-widget.js          # Vanilla JS chat widget (session history, sources, retry)
+├── backend/                # CPU-only FastAPI + ChromaDB + Gemini RAG backend
+│   ├── app/                # FastAPI endpoints, hybrid retriever, Gemini generator
+│   ├── data/               # Structured JSON knowledge base
+│   ├── tests/              # Pytest suite (retrieval, API, rate limit, anti-hallucination)
+│   ├── Dockerfile          # Container image for Render / Railway / Cloud Run
+│   └── README.md           # Backend setup & deployment guide
 ├── Resume.pdf              # Crisp 1-page ATS-friendly resume
 ├── og-image.png            # 1200x630 Open Graph social preview card
 ├── robots.txt              # Search engine crawler directives
@@ -85,6 +93,19 @@ No package manager, build step, or runtime dependencies are required:
      python -m http.server 8000
      ```
      Then navigate to `http://localhost:8000`.
+
+---
+
+## 🤖 Vihaan AI — RAG Portfolio Assistant
+
+An editorial floating AI chat widget integrated into the portfolio, backed by a modular CPU-only Python RAG service in [`backend/`](backend/README.md):
+
+- **Frontend Widget (`chat-widget.css`, `chat-widget.js`)**: Bottom-right floating widget using the portfolio's light/dark CSS tokens, session history, suggested questions, clickable source chips, and retry handling.
+- **RAG Backend (`backend/`)**: FastAPI + `all-MiniLM-L6-v2` (CPU) + ChromaDB + hybrid retrieval (structured, semantic, metadata-filtered, URL) + Google Gemini API.
+- **Local Full-Stack Run**:
+  1. Start the backend: `cd backend && .venv\Scripts\uvicorn app.main:app --reload --port 8000`
+  2. Serve the static frontend from root: `python -m http.server 8080`
+  3. Open `http://localhost:8080` — the widget automatically targets `http://127.0.0.1:8000` locally.
 
 ---
 

@@ -1,0 +1,527 @@
+{
+  "schema_version": "1.0.0",
+  "owner": "Vihaan Varshney",
+  "primary_source": "https://vihaanvarshney.com/",
+  "last_updated": "2026-11-28T00:00:00Z",
+  "audit_notes": [
+    "Certifications discrepancy: index.html #certifications displays 3 cards (HarvardX CS50P, NPTEL/IIIT Delhi HCI, Udemy ML A-Z [2026]), whereas Resume.pdf and README.md also list 3 Credly Digital Badges (2026) for AWS Academy Graduate (Cloud Architecting, Generative AI Foundations, Machine Learning for NLP). Both are included in the knowledge base.",
+    "Academic timeline note: index.html hero states 'Year 3 (Sem 5)' while Education Journey lists completed Semesters 1-4 (CGPA 9.26). Semester 5 is in progress / not yet graded.",
+    "No dedicated 'Awards/Achievements' section exists on the website; verified achievements (CGPA 9.26, 94.33% in Class 12 CBSE, PyPI package author for fresh-lang, Google Student Ambassador 2026) are captured under achievements."
+  ],
+  "records": [
+    {
+      "id": "profile-01",
+      "category": "personal_profile",
+      "title": "Vihaan Varshney — Overview & Bio",
+      "content": "Vihaan Varshney is a Software & AI/ML Engineer and a B.Tech Computer Science and Engineering (AI & ML) student at Vellore Institute of Technology (VIT), Vellore, currently in Year 3 (Semester 5) with a CGPA of 9.26 across 4 completed semesters. He is open to internships and passionate about building user-centric, scalable solutions at the intersection of clean code and intelligent systems. His hands-on experience spans Python, C++, Java, JavaScript, Web Technologies, Artificial Intelligence, Machine Learning, Compiler Design, Operating Systems, and Cloud Computing. He is fluent in English and a native speaker of Hindi, based across Vellore (Tamil Nadu) and Delhi-NCR.",
+      "metadata": {
+        "name": "Vihaan Varshney",
+        "role": "Software & AI/ML Engineer",
+        "status": "Open to Internships",
+        "location": "Vellore, T.N. / Delhi-NCR",
+        "languages_spoken": ["English (Fluent)", "Hindi (Native)"],
+        "degree": "B.Tech CSE (AI & ML)",
+        "institution": "VIT Vellore",
+        "cgpa": "9.26"
+      },
+      "source_url": "https://vihaanvarshney.com/#about",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "edu-vit-overview",
+      "category": "education",
+      "title": "B.Tech CSE (AI & ML) — VIT Vellore",
+      "content": "Vihaan Varshney is pursuing a Bachelor of Technology (B.Tech) in Computer Science and Engineering with a specialization in Artificial Intelligence & Machine Learning at Vellore Institute of Technology (VIT), Vellore. He has completed 4 semesters with a cumulative GPA (CGPA) of 9.26 and is currently in Year 3 (Semester 5).",
+      "metadata": {
+        "institution": "Vellore Institute of Technology (VIT), Vellore",
+        "degree": "B.Tech. in Computer Science & Engineering (AI & ML)",
+        "cgpa": 9.26,
+        "completed_semesters": 4,
+        "current_standing": "Year 3 (Sem 5)",
+        "level": "undergraduate"
+      },
+      "source_url": "https://vihaanvarshney.com/#education",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "edu-sem-4",
+      "category": "education",
+      "title": "Semester 4 — VIT Vellore (2026, GPA 9.22)",
+      "content": "In Semester 4 (2026) at VIT Vellore, Vihaan achieved a GPA of 9.22. Coursework covered Web Programming, Design and Analysis of Algorithms, Computer Architecture & Organization, Microprocessors & Microcontrollers, Probability and Statistics, Human Computer Interaction, and Theory of Computation.",
+      "metadata": {
+        "semester": 4,
+        "year": 2026,
+        "gpa": 9.22,
+        "institution": "VIT Vellore",
+        "courses": [
+          "Web Programming",
+          "Design and Analysis of Algorithms",
+          "Computer Architecture & Organization",
+          "Microprocessors & Microcontrollers",
+          "Probability and Statistics",
+          "Human Computer Interaction",
+          "Theory of Computation"
+        ]
+      },
+      "source_url": "https://vihaanvarshney.com/#education",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "edu-sem-3",
+      "category": "education",
+      "title": "Semester 3 — VIT Vellore (2025, GPA 9.27)",
+      "content": "In Semester 3 (2025) at VIT Vellore, Vihaan achieved a GPA of 9.27. Coursework covered Java OOP, Data Structures & Algorithms, Digital Systems Design, Complex Variables & Linear Algebra, Discrete Mathematics & Graph Theory, and Technical Report Writing.",
+      "metadata": {
+        "semester": 3,
+        "year": 2025,
+        "gpa": 9.27,
+        "institution": "VIT Vellore",
+        "courses": [
+          "Java OOP",
+          "Data Structures & Algorithms",
+          "Digital Systems Design",
+          "Complex Variables & Linear Algebra",
+          "Discrete Mathematics & Graph Theory",
+          "Technical Report Writing"
+        ]
+      },
+      "source_url": "https://vihaanvarshney.com/#education",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "edu-sem-2",
+      "category": "education",
+      "title": "Semester 2 — VIT Vellore (2025, GPA 9.45)",
+      "content": "In Semester 2 (2025) at VIT Vellore, Vihaan achieved a GPA of 9.45. Coursework covered Structured & Object-Oriented Programming (C/C++), Differential Equations & Transforms, and Technical English Communication.",
+      "metadata": {
+        "semester": 2,
+        "year": 2025,
+        "gpa": 9.45,
+        "institution": "VIT Vellore",
+        "courses": [
+          "Structured & Object-Oriented Programming",
+          "Differential Equations & Transforms",
+          "Technical English Communication"
+        ]
+      },
+      "source_url": "https://vihaanvarshney.com/#education",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "edu-sem-1",
+      "category": "education",
+      "title": "Semester 1 — VIT Vellore (2024, GPA 9.12)",
+      "content": "In Semester 1 (2024) at VIT Vellore, Vihaan achieved a GPA of 9.12. Coursework covered Python Programming and Calculus & Matrices.",
+      "metadata": {
+        "semester": 1,
+        "year": 2024,
+        "gpa": 9.12,
+        "institution": "VIT Vellore",
+        "courses": ["Python Programming", "Calculus & Matrices"]
+      },
+      "source_url": "https://vihaanvarshney.com/#education",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "edu-highschool",
+      "category": "education",
+      "title": "Class 12 — Gurukul The School (CBSE, 2024, 94.33%)",
+      "content": "Vihaan completed Class 12 higher secondary CBSE education in 2024 at Gurukul The School in the Science stream with 94.33%, earning distinction in Computer Science & AI, Mathematics, Physics, Chemistry, and English.",
+      "metadata": {
+        "institution": "Gurukul The School",
+        "board": "CBSE",
+        "year": 2024,
+        "percentage": "94.33%",
+        "level": "highschool",
+        "subjects": ["Computer Science & AI", "Mathematics", "Physics", "Chemistry", "English"]
+      },
+      "source_url": "https://vihaanvarshney.com/#education",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "skill-languages",
+      "category": "technical_skills",
+      "title": "Programming Languages",
+      "content": "Vihaan's programming languages include Python (CS50P), C / C++ (Memory management), TypeScript, JavaScript (ES6+), Java (OOP), SQL, R (Statistics), and HTML5 & CSS3.",
+      "metadata": {
+        "domain": "languages",
+        "items": ["Python", "C", "C++", "TypeScript", "JavaScript", "Java", "SQL", "R", "HTML5", "CSS3"]
+      },
+      "source_url": "https://vihaanvarshney.com/#skills",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "skill-web",
+      "category": "technical_skills",
+      "title": "Web & Full-Stack Technologies",
+      "content": "For web and full-stack development, Vihaan works with React, Next.js, FastAPI (Async), Django & Django REST Framework (DRF), Node.js & Express, Tailwind CSS, REST APIs, and Chrome Extensions (Manifest V3).",
+      "metadata": {
+        "domain": "web",
+        "items": ["React", "Next.js", "FastAPI", "Django", "DRF", "Node.js", "Express", "Tailwind CSS", "REST APIs", "Chrome Extensions (MV3)"]
+      },
+      "source_url": "https://vihaanvarshney.com/#skills",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "skill-ai",
+      "category": "technical_skills",
+      "title": "AI, Machine Learning & Data Science",
+      "content": "In AI, Machine Learning, and Data Science, Vihaan has hands-on experience with TensorFlow & Keras, Scikit-Learn, XGBoost, NumPy, Pandas, Matplotlib, U-Net & EfficientNetB0, Grad-CAM, EasyOCR, and Google Gemini AI.",
+      "metadata": {
+        "domain": "ai",
+        "items": ["TensorFlow", "Keras", "Scikit-Learn", "XGBoost", "NumPy", "Pandas", "Matplotlib", "U-Net", "EfficientNetB0", "Grad-CAM", "EasyOCR", "Google Gemini AI"]
+      },
+      "source_url": "https://vihaanvarshney.com/#skills",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "skill-databases",
+      "category": "technical_skills",
+      "title": "Databases & Storage Systems",
+      "content": "Vihaan's database and storage experience covers PostgreSQL (including Row-Level Security / RLS), Prisma ORM, Django ORM, Redis & Celery, MySQL, and SQLite.",
+      "metadata": {
+        "domain": "databases",
+        "items": ["PostgreSQL", "Prisma ORM", "Django ORM", "Redis", "Celery", "MySQL", "SQLite"]
+      },
+      "source_url": "https://vihaanvarshney.com/#skills",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "skill-compilers",
+      "category": "technical_skills",
+      "title": "Compilers & Systems Core",
+      "content": "In compilers and core computer science systems, Vihaan has built Pratt Parsers, Bytecode Virtual Machines with Mark-and-Sweep Garbage Collection, OS Process Schedulers (Round Robin, SJF, Priority, FCFS, SRTF), Data Structures & Algorithms, and worked with Microprocessors (8086 / ARM).",
+      "metadata": {
+        "domain": "compilers",
+        "items": ["Pratt Parser", "Bytecode VM", "Garbage Collection", "OS Process Schedulers", "Data Structures & Algorithms", "Microprocessors (8086/ARM)"]
+      },
+      "source_url": "https://vihaanvarshney.com/#skills",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "skill-tooling",
+      "category": "technical_skills",
+      "title": "Tooling, Cloud & DevOps",
+      "content": "Vihaan's tooling, cloud, and DevOps stack includes Docker & Docker Compose, Git & GitHub Actions (CI/CD), PyPI Packaging, pytest, AWS, Linux / Unix Shell, VS Code, Jupyter Notebook, and Google Colab.",
+      "metadata": {
+        "domain": "tooling",
+        "items": ["Docker", "Docker Compose", "Git", "GitHub Actions", "PyPI Packaging", "pytest", "AWS", "Linux / Unix Shell", "VS Code", "Jupyter Notebook", "Google Colab"]
+      },
+      "source_url": "https://vihaanvarshney.com/#skills",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "intern-carbonetics",
+      "category": "internships",
+      "title": "AI / ML Intern — Carbonetics Carbon Capture Pvt. Ltd.",
+      "content": "From June 2026 to July 2026 (Summer 2026, 6-week intensive programme, Remote / New Delhi, India), Vihaan worked as an AI / ML Summer Intern at Carbonetics Carbon Capture Pvt. Ltd. He designed and developed end-to-end applied machine learning pipelines for industrial carbon capture analytics and process optimization. Responsibilities included exploratory data analysis (EDA), data cleaning, missing-value imputation, feature engineering, training and benchmarking supervised regression and classification models with Scikit-learn and XGBoost, hyperparameter tuning, cross-validation, Joblib serialization, and deploying trained models as FastAPI REST inference endpoints. Maintained a version-controlled weekly codebase on GitHub and received verified certificate CERT-09 signed by CEO & Co-Founder Yash Agarwal.",
+      "metadata": {
+        "role": "AI / ML Intern",
+        "company": "Carbonetics Carbon Capture Pvt. Ltd.",
+        "period": "June 2026 – July 2026",
+        "location": "Remote – New Delhi, India",
+        "certificate_ref": "CERT-09",
+        "github_repo": "https://github.com/CodeClosed/Carbonetics_internship_weekly_codes",
+        "company_url": "https://www.carbonetics.cc",
+        "technologies": ["Python", "Scikit-learn", "XGBoost", "NumPy", "Pandas", "FastAPI", "Joblib", "Git"]
+      },
+      "source_url": "https://vihaanvarshney.com/#experience",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "exp-gsa",
+      "category": "professional_experience",
+      "title": "Google Student Ambassador — VIT Vellore",
+      "content": "Selected as a Google Student Ambassador for 2026 (Nov 2026 – Present) through the Google Student Ambassador Program MIET at VIT Vellore. Vihaan represents Google and its Gemini ecosystem on campus, promotes awareness and adoption of AI technologies among students, engages the campus community through technology initiatives, showcases Google's AI tools, and collaborates with fellow student ambassadors nationwide.",
+      "metadata": {
+        "role": "Google Student Ambassador",
+        "organization": "Google Student Ambassador Program MIET",
+        "campus": "VIT Vellore",
+        "period": "Nov 2026 – Present",
+        "skills": ["Artificial Intelligence", "Generative AI", "Leadership", "Community Building", "Communication"]
+      },
+      "source_url": "https://vihaanvarshney.com/#experience",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-fresh-lang",
+      "category": "projects",
+      "title": "The Fresh Programming Language",
+      "content": "The Fresh Programming Language is a statically-typed, compiled programming language engineered by Vihaan. It features a top-down operator precedence Pratt parser, pattern matching, an optimizing bytecode compiler, a custom stack-based Virtual Machine with mark-and-sweep garbage collection, first-class closures, native C transpilation, VS Code tooling, 90 passing pytest tests, and a published PyPI CLI package (fresh-lang).",
+      "metadata": {
+        "domain": "compilers",
+        "badge": "PyPI Verified",
+        "technologies": ["Compiler Design", "Pratt Parser", "Pattern Matching", "Bytecode VM", "Python", "C", "Garbage Collection", "pytest", "VS Code Tooling", "PyPI"],
+        "github_url": "https://github.com/CodeClosed/fresh-lang",
+        "pypi_url": "https://pypi.org/project/fresh-lang/"
+      },
+      "source_url": "https://github.com/CodeClosed/fresh-lang",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-os-simulator",
+      "category": "projects",
+      "title": "OS Process Simulator & CPU Scheduler",
+      "content": "An interactive web-based operating system simulator visualizing 5-state process lifecycles (NEW, READY, RUNNING, WAITING, TERMINATED) and 6 CPU scheduling algorithms (FCFS, Round Robin, SJF, SRTF, Preemptive & Non-preemptive Priority) with dynamic Gantt charts, live PCB register inspection, and time-travel execution. Built with React 18, Vite, and Tailwind CSS.",
+      "metadata": {
+        "domain": "compilers",
+        "badge": "Live Web Simulator",
+        "technologies": ["React 18", "Vite", "Tailwind CSS", "Operating Systems", "CPU Schedulers", "Gantt Visualizer"],
+        "github_url": "https://github.com/CodeClosed/OS-Project-PCB-State",
+        "live_url": "https://os-project-pcb-state.vercel.app"
+      },
+      "source_url": "https://github.com/CodeClosed/OS-Project-PCB-State",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-nutrimenu-ai",
+      "category": "projects",
+      "title": "NutriMenu AI Platform",
+      "content": "NutriMenu AI Platform is a clinical 3-tier food recommendation platform bridging physical restaurant menus (via EasyOCR text extraction) with individual biometric health matrices (Mifflin-St Jeor formula) and Google Gemini Flash. Built with FastAPI, React 18 + Vite, and Tailwind CSS, containerized with Docker, and backed by 96 passing pytest tests with zero-tolerance allergen guardrails.",
+      "metadata": {
+        "domain": "ai",
+        "badge": "Gemini Flash / OCR",
+        "technologies": ["FastAPI", "React 18", "Vite", "Tailwind CSS", "Python", "EasyOCR", "Google Gemini Flash", "Docker", "pytest"],
+        "github_url": "https://github.com/CodeClosed/AI-Project",
+        "live_url": "https://ai-project-vit-9baf.vercel.app"
+      },
+      "source_url": "https://github.com/CodeClosed/AI-Project",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-chest-xray",
+      "category": "projects",
+      "title": "Chest X-Ray AI Analysis System",
+      "content": "A dual-model deep learning medical imaging system pairing a Next.js and TypeScript interactive web frontend with a FastAPI inference backend. Uses U-Net for lung segmentation, EfficientNetB0 for 3-class disease classification (COVID-19, Normal, Pneumonia), and Grad-CAM visual heatmaps for explainable clinical reasoning.",
+      "metadata": {
+        "domain": "ai",
+        "badge": "U-Net / Grad-CAM",
+        "technologies": ["TypeScript", "Next.js", "FastAPI", "TensorFlow", "U-Net", "EfficientNetB0", "Grad-CAM"],
+        "github_url": "https://github.com/CodeClosed/Cloud-Project"
+      },
+      "source_url": "https://github.com/CodeClosed/Cloud-Project",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-fix-master",
+      "category": "projects",
+      "title": "FIX_MASTER Service Dispatch",
+      "content": "An enterprise-grade relational database and service management system for residential campuses. Built with PostgreSQL, Prisma ORM, Node.js, and Docker, featuring strict 3NF/BCNF schema normalization, floor-optimized technician routing queues, automated audit triggers, stored procedures, SLA tracking, and multi-role portals.",
+      "metadata": {
+        "domain": "fullstack",
+        "badge": "3NF / BCNF Schema",
+        "technologies": ["PostgreSQL", "Prisma ORM", "Node.js", "Audit Triggers", "Stored Procedures", "Docker"],
+        "github_url": "https://github.com/CodeClosed/FIX_MASTER"
+      },
+      "source_url": "https://github.com/CodeClosed/FIX_MASTER",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-fixplz",
+      "category": "projects",
+      "title": "FixPlz Facilities & Work-Orders",
+      "content": "A collaborative campus-scale grievance and facilities work-order platform featuring strict SLA countdown clocks, hierarchical breach escalation, skills-matrix routing, QR-verified arrival proof, and PostgreSQL Row-Level Security (RLS). Vihaan contributed to the Django 5 backend APIs, PostgreSQL RLS policies, and Celery/Redis asynchronous task workflows (frontend built with React 19 and Tailwind 4).",
+      "metadata": {
+        "domain": "fullstack",
+        "badge": "PostgreSQL RLS / Celery",
+        "technologies": ["Django 5", "PostgreSQL (RLS)", "React 19", "Celery", "Redis", "Tailwind 4", "REST API"],
+        "github_url": "https://github.com/sudeep-codes/FixPlz"
+      },
+      "source_url": "https://github.com/sudeep-codes/FixPlz",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-inventory-ims",
+      "category": "projects",
+      "title": "Web-Based Inventory Management",
+      "content": "A responsive client-side inventory management platform built with HTML5, CSS3, and JavaScript ES6 featuring CRUD workflows, tabular data import/export (CSV/JSON), automated chronological transaction activity logs, low-stock threshold alerts, and user profile management.",
+      "metadata": {
+        "domain": "fullstack",
+        "badge": "Data Management",
+        "technologies": ["HTML5", "CSS3", "JavaScript ES6", "CSV/JSON Export", "Transaction Logs"],
+        "github_url": "https://github.com/CodeClosed/Web-Programing-Project-IMS-24BAI0158"
+      },
+      "source_url": "https://github.com/CodeClosed/Web-Programing-Project-IMS-24BAI0158",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-portfolio-site",
+      "category": "projects",
+      "title": "Minimalist Editorial Portfolio (vihaanvarshney.com)",
+      "content": "A zero-dependency, typography-first engineering portfolio built with semantic HTML5, custom CSS3 design tokens, and vanilla JavaScript ES6+. Features instant client-side domain filtering, accessible accordions, system-aware light/dark theming with persistent state, and custom vector monogram assets.",
+      "metadata": {
+        "domain": "frontend",
+        "badge": "Minimalist Editorial",
+        "technologies": ["HTML5", "CSS3", "Vanilla JavaScript ES6+", "Client-Side Filtering", "Responsive Design"],
+        "github_url": "https://github.com/CodeClosed/website",
+        "live_url": "https://vihaanvarshney.com/"
+      },
+      "source_url": "https://github.com/CodeClosed/website",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-newtab-dashboard",
+      "category": "projects",
+      "title": "New Tab Dashboard (Brave & Chrome Extension)",
+      "content": "A local-first, customizable New Tab browser extension for Brave and Chrome built with Manifest V3, JavaScript ES6+, CSS3, and HTML5. Features a two-stage glass architecture, frosted glass collections hub, tabbed stack view, free-drag widget repositioning, floating dock, multiple Spaces, and automated snapshots with zero telemetry.",
+      "metadata": {
+        "domain": "frontend",
+        "badge": "Manifest V3",
+        "technologies": ["Manifest V3", "JavaScript ES6+", "CSS3", "HTML5", "Chrome Extension API", "Local-First Storage"],
+        "github_url": "https://github.com/CodeClosed/brave-newtab-dashboard"
+      },
+      "source_url": "https://github.com/CodeClosed/brave-newtab-dashboard",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "proj-ml-regression",
+      "category": "projects",
+      "title": "Machine Learning Regression Models Project",
+      "content": "Listed on Vihaan's resume: built and evaluated end-to-end regression pipelines in Python and Scikit-learn with feature engineering, cross-validation, and comparative error analysis.",
+      "metadata": {
+        "domain": "ai",
+        "source": "Resume.pdf",
+        "technologies": ["Python", "Scikit-learn", "Feature Engineering", "Cross-Validation"]
+      },
+      "source_url": "https://vihaanvarshney.com/Resume.pdf",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "cert-cs50p",
+      "category": "certifications",
+      "title": "HarvardX CS50P — Introduction to Programming with Python (2024)",
+      "content": "Verified certification from Harvard University (HarvardX, 2024): CS50's Introduction to Programming with Python. Covered Python language internals, regex pattern parsing, unit testing with pytest, and file I/O.",
+      "metadata": {
+        "issuer": "Harvard University (HarvardX)",
+        "year": 2024,
+        "verified_url": "https://cs50.harvard.edu/certificates/9f567f23-bfd6-4d35-85c7-fa453d0cf8eb"
+      },
+      "source_url": "https://cs50.harvard.edu/certificates/9f567f23-bfd6-4d35-85c7-fa453d0cf8eb",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "cert-nptel-hci",
+      "category": "certifications",
+      "title": "NPTEL Human Computer Interaction — IIIT Delhi (2026)",
+      "content": "Verified certification from IIIT Delhi via NPTEL (2026): Human Computer Interaction. Covered cognitive ergonomics, GOMS modeling, Fitts's law, usability heuristics, interaction design, and accessibility standards.",
+      "metadata": {
+        "issuer": "IIIT Delhi / NPTEL",
+        "year": 2026,
+        "verified_url": "https://nptel.ac.in/noc/E_Certificate/NOC26CS70S278550137305022221"
+      },
+      "source_url": "https://nptel.ac.in/noc/E_Certificate/NOC26CS70S278550137305022221",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "cert-udemy-ml",
+      "category": "certifications",
+      "title": "Udemy Machine Learning A-Z [2026]",
+      "content": "Verified certification from SuperDataScience Team via Udemy (2026): Machine Learning A-Z [2026]. Covered hands-on machine learning & deep learning modeling with Python and R, regression, classification, clustering, and NLP on AWS.",
+      "metadata": {
+        "issuer": "SuperDataScience Team via Udemy",
+        "year": 2026,
+        "verified_url": "https://www.udemy.com/certificate/UC-8d586cff-5f7e-4ce8-99bb-78b1e11b003d/"
+      },
+      "source_url": "https://www.udemy.com/certificate/UC-8d586cff-5f7e-4ce8-99bb-78b1e11b003d/",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "cert-aws-credly",
+      "category": "certifications",
+      "title": "AWS Academy Graduate Credly Digital Badges (3, 2026)",
+      "content": "Listed in Vihaan's resume and README: 3 Credly Digital Badges earned in 2026 as an AWS Academy Graduate — Cloud Architecting, Generative AI Foundations, and Machine Learning for Natural Language Processing.",
+      "metadata": {
+        "issuer": "AWS Academy / Credly",
+        "year": 2026,
+        "badges": [
+          "Cloud Architecting",
+          "Generative AI Foundations",
+          "Machine Learning for Natural Language Processing"
+        ]
+      },
+      "source_url": "https://vihaanvarshney.com/Resume.pdf",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "ach-highlights",
+      "category": "achievements",
+      "title": "Key Academic & Engineering Achievements",
+      "content": "Vihaan Varshney maintains a 9.26 CGPA across 4 semesters at VIT Vellore (with a 9.45 GPA in Semester 2), scored 94.33% in Class 12 CBSE (2024), is a published PyPI package author (fresh-lang), and was selected as a Google Student Ambassador for 2026 at VIT Vellore. His projects include 90 passing pytest tests for Fresh Lang and 96 passing pytest tests for NutriMenu AI.",
+      "metadata": {
+        "highlights": [
+          "9.26 CGPA at VIT Vellore",
+          "94.33% in Class 12 CBSE",
+          "Published PyPI package author (fresh-lang)",
+          "Google Student Ambassador 2026"
+        ]
+      },
+      "source_url": "https://vihaanvarshney.com/",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "gh-repos-summary",
+      "category": "github_repositories",
+      "title": "GitHub Profile & Featured Repositories",
+      "content": "Vihaan's GitHub profile is https://github.com/CodeClosed. Featured repositories include: fresh-lang (https://github.com/CodeClosed/fresh-lang), OS-Project-PCB-State (https://github.com/CodeClosed/OS-Project-PCB-State), AI-Project / NutriMenu (https://github.com/CodeClosed/AI-Project), Cloud-Project / Chest X-Ray AI (https://github.com/CodeClosed/Cloud-Project), FIX_MASTER (https://github.com/CodeClosed/FIX_MASTER), FixPlz contribution (https://github.com/sudeep-codes/FixPlz), Web-Programing-Project-IMS-24BAI0158 (https://github.com/CodeClosed/Web-Programing-Project-IMS-24BAI0158), website (https://github.com/CodeClosed/website), brave-newtab-dashboard (https://github.com/CodeClosed/brave-newtab-dashboard), and Carbonetics_internship_weekly_codes (https://github.com/CodeClosed/Carbonetics_internship_weekly_codes).",
+      "metadata": {
+        "github_username": "CodeClosed",
+        "profile_url": "https://github.com/CodeClosed",
+        "repositories": [
+          "https://github.com/CodeClosed/fresh-lang",
+          "https://github.com/CodeClosed/OS-Project-PCB-State",
+          "https://github.com/CodeClosed/AI-Project",
+          "https://github.com/CodeClosed/Cloud-Project",
+          "https://github.com/CodeClosed/FIX_MASTER",
+          "https://github.com/sudeep-codes/FixPlz",
+          "https://github.com/CodeClosed/Web-Programing-Project-IMS-24BAI0158",
+          "https://github.com/CodeClosed/website",
+          "https://github.com/CodeClosed/brave-newtab-dashboard",
+          "https://github.com/CodeClosed/Carbonetics_internship_weekly_codes"
+        ]
+      },
+      "source_url": "https://github.com/CodeClosed",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "social-links",
+      "category": "social_media_links",
+      "title": "Social Media & Developer Profiles",
+      "content": "Vihaan Varshney's official online profiles: GitHub (https://github.com/CodeClosed), LinkedIn (https://www.linkedin.com/in/vihaan-varshney/), PyPI (https://pypi.org/project/fresh-lang/), and Personal Portfolio Website (https://vihaanvarshney.com/).",
+      "metadata": {
+        "github": "https://github.com/CodeClosed",
+        "linkedin": "https://www.linkedin.com/in/vihaan-varshney/",
+        "portfolio": "https://vihaanvarshney.com/",
+        "pypi": "https://pypi.org/project/fresh-lang/"
+      },
+      "source_url": "https://vihaanvarshney.com/#contact",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "contact-info",
+      "category": "contact_information",
+      "title": "Contact Information",
+      "content": "You can contact Vihaan Varshney via email at vihaan.varshney@outlook.com, by phone at +91 - 92055 91830 (listed on his resume), or connect via LinkedIn (https://www.linkedin.com/in/vihaan-varshney/) and GitHub (https://github.com/CodeClosed). He is open to internship opportunities, technical collaborations, and software engineering discussions.",
+      "metadata": {
+        "email": "vihaan.varshney@outlook.com",
+        "phone": "+91 - 92055 91830",
+        "linkedin": "https://www.linkedin.com/in/vihaan-varshney/",
+        "github": "https://github.com/CodeClosed"
+      },
+      "source_url": "https://vihaanvarshney.com/#contact",
+      "last_updated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "resume-link",
+      "category": "resume",
+      "title": "ATS Resume (PDF)",
+      "content": "Vihaan Varshney's 1-page ATS-friendly resume is available for direct download at https://vihaanvarshney.com/Resume.pdf. It summarizes his education at VIT Vellore (CGPA 9.26), technical skills, AI/ML Summer Internship at Carbonetics Carbon Capture Pvt. Ltd., projects, and certifications.",
+      "metadata": {
+        "format": "PDF",
+        "pages": 1,
+        "download_url": "https://vihaanvarshney.com/Resume.pdf"
+      },
+      "source_url": "https://vihaanvarshney.com/Resume.pdf",
+      "last_updated": "2026-11-28T00:00:00Z"
+    }
+  ]
+}
