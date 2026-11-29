@@ -132,6 +132,7 @@ class PortfolioVectorStore:
         query_text: str,
         n_results: int = 6,
         where: Optional[Dict[str, Any]] = None,
+        query_embedding: Optional[List[float]] = None,
     ) -> List[Dict[str, Any]]:
         """Run a semantic vector search, optionally filtered by metadata."""
         total = self.count()
@@ -139,9 +140,9 @@ class PortfolioVectorStore:
             return []
 
         k = min(n_results, total)
-        query_embedding = self.embedder.embed_query(query_text)
+        embedding = query_embedding if query_embedding is not None else self.embedder.embed_query(query_text)
         kwargs: Dict[str, Any] = {
-            "query_embeddings": [query_embedding],
+            "query_embeddings": [embedding],
             "n_results": k,
             "include": ["documents", "metadatas", "distances"],
         }

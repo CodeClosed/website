@@ -144,8 +144,11 @@ class HybridRetriever:
                         "retrieval_method": merged_methods,
                     }
 
+        # Compute query embedding once on CPU and reuse across semantic + filtered search
+        query_embedding = self.store.embedder.embed_query(query)
+
         # 1. Semantic vector search
-        semantic_hits = self.store.query(query, n_results=top_k)
+        semantic_hits = self.store.query(query, n_results=top_k, query_embedding=query_embedding)
         _merge(semantic_hits, "semantic")
 
         # 2. Metadata-filtered search when category intents are detected
@@ -156,7 +159,9 @@ class HybridRetriever:
                 if len(target_categories) == 1
                 else {"category": {"$in": target_categories}}
             )
-            filtered_hits = self.store.query(query, n_results=top_k, where=where_filter)
+            filtered_hits = self.store.query(
+                query, n_results=top_k, where=where_filter, query_embedding=query_embedding
+            )
             _merge(filtered_hits, "metadata_filter", boost=0.08)
 
         # 3. Structured exact-fact lookup
